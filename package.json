@@ -1,0 +1,23 @@
+{
+  "name": "@swcstudiospace/aimee",
+  "version": "0.0.0",
+  "description": "Aimee Codes - agentic coding assistant CLI",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/swcstudiospace/npm-aimee-codes.git"
+  },
+  "bin": {
+    "aimee": "./bin/cli.js"
+  },
+  "scripts": {
+    "postinstall": "node ./scripts/install.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
